@@ -1,22 +1,3 @@
-"""
-Friendly desktop robot: sees faces, reads hand gestures, listens and talks.
-
-Install (Python 3.11 recommended):
-    pip install opencv-contrib-python mediapipe numpy pyttsx3 SpeechRecognition pyaudio google-genai edge-tts pygame
-
-For AI answers, set the GEMINI_API_KEY environment variable first.
-You can also type a question in the terminal and press Enter.
-
-Run:
-    python robot.py
-    python robot.py YourName     (learn your face)
-    python robot.py --voices     (hear the installed voices)
-
-Keys (click the camera window first):  q = quit,  s = stop speaking
-Just speak: the robot's name is not needed. Say "stop" to interrupt it.
-Voice: "hello", "my name is Ravi", "who am i", "how many fingers", "what time",
-       "what is the date", "tell me a joke", "take a photo", "open youtube", "bye"
-"""
 
 import ast
 import datetime
